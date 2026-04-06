@@ -39,10 +39,7 @@ function createApp(database: Database) {
   }
 
   function calculateCostForNightTicket(age: number | undefined, baseCost: number) {
-    if (age === undefined) {
-      return 0;
-    }
-    if (age < 6) {
+    if (age === undefined || age < 6) {
       return 0;
     }
     if (age > 64) {
