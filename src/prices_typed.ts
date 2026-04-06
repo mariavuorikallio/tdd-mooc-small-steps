@@ -32,7 +32,7 @@ function createApp(database: Database) {
 
   function calculateCost(age: number | undefined, type: string, date: Temporal.PlainDate | undefined, baseCost: number) {
     return type === "night"
-     ? calculateCostForNightTicket(age, baseCost);
+     ? calculateCostForNightTicket(age, baseCost)
      : calculateCostForDayTicket(age, date, baseCost);
   }
 
