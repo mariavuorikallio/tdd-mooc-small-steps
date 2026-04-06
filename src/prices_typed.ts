@@ -76,8 +76,8 @@ function createApp(database: Database) {
     return reduction;
   }
 
-  function isMonday(date: Date) {
-    return date.getUTCDay() === 1;
+  function isMonday(date: PlainDate) {
+    return date.dayOfWeek === 1;
   }
 
   function isHoliday(date: Date | undefined) {
