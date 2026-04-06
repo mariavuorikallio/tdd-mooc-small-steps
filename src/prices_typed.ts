@@ -30,12 +30,10 @@ function createApp(database: Database) {
     }
   }
 
-  function calculateCost(age: number | undefined, type: string, date: Date | undefined, baseCost: number) {
-    if (type === "night") {
-      return calculateCostForNightTicket(age, baseCost);
-    } else {
-      return calculateCostForDayTicket(age, date, baseCost);
-    }
+  function calculateCost(age: number | undefined, type: string, date: Temporal.PlainDate | undefined, baseCost: number) {
+    return type === "night"
+     ? calculateCostForNightTicket(age, baseCost);
+     : calculateCostForDayTicket(age, date, baseCost);
   }
 
   function calculateCostForNightTicket(age: number | undefined, baseCost: number) {
