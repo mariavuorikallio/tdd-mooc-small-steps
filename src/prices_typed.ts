@@ -71,7 +71,7 @@ function createApp(database: Database) {
     return reduction;
   }
 
-  function isMonday(date: PlainDate) {
+  function isMonday(date: Temporal.PlainDate) {
     return date.dayOfWeek === 1;
   }
 
